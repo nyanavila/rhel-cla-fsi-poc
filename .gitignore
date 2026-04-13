@@ -1,0 +1,17 @@
+# Sensitive files
+*.tar
+*.log
+*.key
+*.pem
+*.token
+
+# Model files
+*.gguf
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
